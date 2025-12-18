@@ -1,0 +1,5 @@
+{
+  "name": "CelebMash: DNA Guessing Game",
+  "description": "A fun game where AI generates a 'child' of two random celebrities, and you have to guess who the famous parents are based on facial features.",
+  "requestFramePermissions": []
+}
